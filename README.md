@@ -61,3 +61,7 @@ Author
 Obieze David Meniru
 
 Industrial Chemistry | Data Analytics | Energy Management | Clean Energy Technology
+
+## Dashboard Preview
+
+![Industrial Energy Consumption Dashboard](image6292.png)
