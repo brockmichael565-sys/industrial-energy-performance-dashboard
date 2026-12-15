@@ -64,4 +64,4 @@ Industrial Chemistry | Data Analytics | Energy Management | Clean Energy Technol
 
 ## Dashboard Preview
 
-![Industrial Energy Consumption Dashboard](image6292.png)
+![Industrial Energy Consumption Dashboard](IMG6292.png)
